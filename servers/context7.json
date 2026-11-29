@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/server.schema.json",
+  "name": "context7",
+  "description": "Context7: current, version-specific documentation for libraries.",
+  "server": {
+    "type": "streamable-http",
+    "url": "https://mcp.context7.com/mcp",
+    "headers": { "Authorization": "Bearer ${env:CONTEXT7_API_KEY}" }
+  },
+  "env": { "CONTEXT7_API_KEY": "optional" }
+}

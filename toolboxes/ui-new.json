@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/toolbox.schema.json",
+  "name": "ui-new",
+  "description": "Starting a new interface: decide, foundation, build, and motion.",
+  "plugins": [
+    "ui-decide",
+    "ui-foundation",
+    "ui-build",
+    "motion"
+  ]
+}

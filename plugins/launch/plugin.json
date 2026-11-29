@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "launch",
+  "version": "0.1.3",
+  "description": "Launch material: videos of UI work, share images per page."
+}

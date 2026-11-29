@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7). `names`: free Emil skills that the aiforui set replaced. Descriptions are shortened because Claude Code shows skill descriptions only within a shared budget (fact C9); each says the skill's job first and which neighbor to use otherwise. Apply with `tbx adapt ui-build`. `summaries`: one-line summaries for `tbx skills` and .agents/toolbox.md.",
+  "parts": [
+    {
+      "source": "aiforui",
+      "path": "skills/emil-component-design",
+      "to": "skills/emil-component-design",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:a66303f42c9ba9bbf81e4151ccfa473a58013a80",
+      "output": "t1:b78322c1f2aa11986e5b57f52fe6841d3582e0966ac2c2c4e96d388ac47864db",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-forms-and-inputs",
+      "to": "skills/emil-forms-and-inputs",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:d128d33e02680a313dd95e0f0164d2ea60fda4ed",
+      "output": "t1:b0e6b31a53293f3328c61306289aa6ed91ea5e803f01c7bffbdd311eaf064d85",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-design-system-docs",
+      "to": "skills/emil-design-system-docs",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:8f37575c1ef2fbc67b89835f5c9196321740e08e",
+      "output": "t1:41bfced1ba7cf10dee89fb5f1f9d24ec437b1d9d07acbfef99d974fdbd6c970c",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-learn-taste",
+      "to": "skills/emil-learn-taste",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:1dce985035fe59703fb071a411cf5c39b20f524f",
+      "output": "t1:d495f89175dd0b30d7d9caf8eed47f17441b69c4304e2f3c7164e6a2bbc548a5",
+      "importedAt": "2026-11-25"
+    }
+  ],
+  "names": {
+    "prototype": "emil-prototype",
+    "emil-design-eng": "emil-ui-review"
+  },
+  "descriptions": {
+    "emil-component-design": "Design React component APIs that are composable and hard to misuse: composition over configuration, compound components, controlled vs uncontrolled, props, asChild/Slot, variants. Use when creating or refactoring reusable components or reviewing a props API. How it looks: the visual skills.",
+    "emil-forms-and-inputs": "Build forms, inputs, buttons and controls that feel right: labels, 16px inputs against iOS zoom, focus states, validation timing, loading and disabled states, Enter and Cmd+Enter submit, autofocus. Use for any form, input, search field, login or checkout flow, button or submit handler.",
+    "emil-design-system-docs": "Write design system documentation an agent can follow (DESIGN.md or docs): which component, which variant, which tokens, generated from the code that exists. Use when creating such docs, or when agents keep hardcoding colors, inventing variants or picking the wrong component."
+  },
+  "summaries": {
+    "emil-component-design": "React component APIs that are hard to misuse",
+    "emil-design-system-docs": "Write DESIGN.md docs that agents can follow",
+    "emil-forms-and-inputs": "Forms, inputs and buttons that feel right",
+    "emil-learn-taste": "Turn your design corrections into written rules"
+  }
+}

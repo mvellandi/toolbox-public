@@ -1,0 +1,102 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7). `names`: free Emil skills that the aiforui set replaced. Descriptions are shortened because Claude Code shows skill descriptions only within a shared budget (fact C9); each says the skill's job first and which neighbor to use otherwise. Apply with `tbx adapt ui-refine`. `summaries`: one-line summaries for `tbx skills` and .agents/toolbox.md.",
+  "parts": [
+    {
+      "source": "aiforui",
+      "path": "skills/emil-ui-polish",
+      "to": "skills/emil-ui-polish",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:c1a34b90f62dad96096d08b8e21a5db786aa3569",
+      "output": "t1:37803ced319c697f1ce0b3480db7d87b906da276594c282f2ad1270ba016fd2f",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-interaction-details",
+      "to": "skills/emil-interaction-details",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:ee6c450189207accee40e2015dfe499d215f5ef0",
+      "output": "t1:6c912021ee3322e1100e729b5b24141c9373bc02ca1280b6248e0e1270e898ed",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-performance",
+      "to": "skills/emil-performance",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:1ef6b329563e2a886b3ffca087c680f61a17279e",
+      "output": "t1:aefe4f869b7ef2c3cf8c00aeefff053a104a9b13a838f9e048cd064fbf491ade",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-touch-and-accessibility",
+      "to": "skills/emil-touch-and-accessibility",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:0940aba2a1641f8c131eb092ddff0adca62e1147",
+      "output": "t1:6c65a46ec2d3d76f60d85adb6ad62be3becb728bf131c79ff58df4b65ad0bc2f",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-mobile-native",
+      "to": "skills/emil-mobile-native",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:c69ae6ef26a1cc3cf3ae14d37fe9d8d50917cd42",
+      "output": "t1:cd25625b903cda04dd54b11d93ba46fa69c7c0d963280ebe5813516dcb781678",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-ui-review",
+      "to": "skills/emil-ui-review",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:febe268dc6718592d03f30b4ec24a6a598b2f629",
+      "output": "t1:29f3975b6efa3f90ff30e8cbcac04d3f8ff4626f74d1ee7d0556375db729afac",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-prep-for-prod",
+      "to": "skills/emil-prep-for-prod",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:4969d6c0d1011351df15a2d40bd5d1c720d30629",
+      "output": "t1:d640709a402ba02c042c5b0a6d28476e1192129bd235696a89022aa20f560f60",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/break-ui",
+      "to": "skills/break-ui",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:3366af548a363c2012e53503cbcf718dc07f047f",
+      "output": "t1:756b6fa9a3c3cf583a2cab77a5eb9f6cc496695a59fbd7ef2a34f3c6a2ad848a",
+      "importedAt": "2026-11-25"
+    }
+  ],
+  "names": {
+    "prototype": "emil-prototype",
+    "emil-design-eng": "emil-ui-review"
+  },
+  "descriptions": {
+    "emil-ui-polish": "The finishing pass for static UI: font rendering, tabular numbers, layout shift, hover/focus/pressed states, hit areas, truncation, stacking, scrollbars, empty states. Use when a screen works but looks unfinished or cheap and you want it fixed. Findings only: emil-ui-review. Motion: emil-animations.",
+    "emil-interaction-details": "Tune the behavior between input and response: delays, thresholds, tension, velocity, hover intent and timers for tooltips, menus, sliders, sheets, toasts, steppers and buttons. Use when an interaction works but feels off in the hand. Building drag and swipe: gestures. Curves and durations: emil-animations.",
+    "emil-performance": "Make a whole UI fast: virtualization of long lists, preloading and lazy loading, layout-shift prevention, GPU compositing, theme switches, keeping animation out of React renders. Use when a page or list is slow, laggy or shifts. One animation dropping frames: animation-performance.",
+    "emil-touch-and-accessibility": "Make interfaces work for touch, keyboard and screen-reader users: tap targets, hover vs touch, focus management, aria labels, reduced motion, iOS Safari quirks. Use when building or reviewing any interactive UI; failures here block shipping. Phone feel (viewport, keyboard, scroll): emil-mobile-native.",
+    "emil-mobile-native": "Make a web app feel native on a phone: sticky hover, tap highlight, the 100vh bug, inputs that zoom, safe areas and the notch, the software keyboard, overscroll and pull-to-refresh, theme-color. Use when it works on desktop but feels like a website on a phone. Try this before emil-animations for mobile complaints.",
+    "emil-ui-review": "Review UI code like a design engineer: spacing, motion, accessibility and polish mistakes that AI leaves behind, ranked by harm; reports, does not fix. Use for a UI diff, a generated component, a pull request, or \"does this look right\". Fixing: emil-ui-polish. Whole app before launch: emil-prep-for-prod.",
+    "emil-prep-for-prod": "Pre-launch sweep of a whole web app across nine lanes (accessibility, performance, mobile, forms, states, motion, theming, leftovers, SEO): fix what a diff can fix, list what needs a device or a person, end with Ship or Not yet. Use the week of a launch, release or demo. One diff: emil-ui-review.",
+    "break-ui": "Stress-test a component or screen with worst-case data (long names, missing fields, huge counts, zero items, non-Latin text, emoji) behind a \"Demo data / Worst case\" toggle, and report what broke with fixes. Use for edge cases or \"try the worst case\". Design review: emil-ui-review. Motion: review-animations."
+  },
+  "summaries": {
+    "break-ui": "Stress-test UI with worst-case data",
+    "emil-interaction-details": "Delays, thresholds and timers that feel right in the hand",
+    "emil-mobile-native": "Make a web app feel native on a phone",
+    "emil-performance": "Make a whole UI fast: long lists, loading, layout shift",
+    "emil-prep-for-prod": "Pre-launch sweep of the whole app; fixes what it can",
+    "emil-touch-and-accessibility": "Touch, keyboard and screen-reader access",
+    "emil-ui-polish": "Finishing pass that fixes details that look unfinished",
+    "emil-ui-review": "Review UI code and report problems by severity"
+  }
+}

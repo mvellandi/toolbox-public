@@ -1,0 +1,141 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7). Descriptions are shortened because Claude Code shows skill descriptions only within a shared budget (fact C9); each says the skill's job first and which neighbor to use otherwise. Policy: animation has its own plugin, so that UI toolboxes and others can include it; where Transitions.dev recipes and Emil Kowalski's rules differ, Emil's rules win and the recipes are starting points. Apply with `tbx adapt motion`. `summaries`: one-line summaries for `tbx skills` and .agents/toolbox.md.",
+  "parts": [
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/animate",
+      "to": "skills/animate",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:6a0393c04fe65ec31746b67956c5d7775a8b9dec",
+      "output": "t1:60cdd6f99a75fdb5d1a1889107c47797e769f7eea589808a7cfe1fbe8c87118d",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/choreograph",
+      "to": "skills/choreograph",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:d95a9d2f4f47c56c05c04522eab52c6d997215c3",
+      "output": "t1:da6d85dbb2cf4583e2cedd240c7b78f7a106b3ecfda078a15439bc342ae2cde1",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/gestures",
+      "to": "skills/gestures",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:759639ab6e4ad2a8578dbf3a4d8cae7a43ecc64f",
+      "output": "t1:c36a701a923b3074c26ce7c407e29c9aefc28eff7d6f1da880b7ae5aa0d5762a",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/review-animations",
+      "to": "skills/review-animations",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:5b83aaadbcae77e09b07b5057c342b8074f7225b",
+      "output": "t1:2e0f38229e0ffcba28f9b4e0ce568353bece1b05a3bb96b8b88cd9d62444b68d",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/improve-animations",
+      "to": "skills/improve-animations",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:f5891a5e4a2b535d59daf89f763abe7ed29135e5",
+      "output": "t1:a5f66094d4a820f6bd8be3dde74fc4a33ebb58316a5d5b910ed3ca2169684702",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/find-animation-opportunities",
+      "to": "skills/find-animation-opportunities",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:4a44e78f996f1e1877ab6d2c82596c64c36e8bb9",
+      "output": "t1:476cf83e6638958e9273a10fc93b9188fdb738becbbc0fe611bacf1a899af993",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/remove-animations",
+      "to": "skills/remove-animations",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:8d9dbf29d9e3153420d80e518a85abc3a9a4a68b",
+      "output": "t1:c361148561a1ef4daf3e61fee4bb8697bd12848f1844fc797b14f62b7615321c",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/animation-performance",
+      "to": "skills/animation-performance",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:70a3674a7db0ef9a27fc5e4eb2f9afc70ad2f0d8",
+      "output": "t1:544c573f3a5fcbd35b331ca263ca002790517501e9f138a93d49e92a97637fd5",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/animation-vocabulary",
+      "to": "skills/animation-vocabulary",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:5b8f08921a61e64893d5d4572752b3362cb8a24d",
+      "output": "t1:c23ecb4bf6db688114663d05744470427485d3f5c304cc0f17e13f3beda47d67",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-animations",
+      "to": "skills/emil-animations",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:ab84ef5a6f20a7603e8a6188bd6b3c11cce317eb",
+      "output": "t1:e95595f2d9b7f52970ae704a27539b6703eecd7f4acc25c2125e189ba611bebd",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "interface-craft",
+      "path": "skills/interface-craft",
+      "to": "skills/interface-craft",
+      "revision": "fa352676cdc1329b753f97d20ecc11d8a61f00b3",
+      "input": "git:38645838eb20f0fa814aa6cda836cb18df02af20",
+      "output": "t1:705a5cbf0aba49654d49e3642fc43c29f3ef734d47245c99f9246499684bba4b",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "transitions-dev",
+      "path": "skills/transitions-dev",
+      "to": "skills/transitions-dev",
+      "revision": "ec4d48f5aa49a068fc89cbc07d69fa378a9b67f1",
+      "input": "git:d3cf88ef571135c9ecb659d2051cb579995f3aae",
+      "output": "t1:fb9ab292af342458d2afa7e9f6fe2e74289c15deba4a10a3dd353d4005a8cc45",
+      "importedAt": "2026-11-25"
+    }
+  ],
+  "descriptions": {
+    "animate": "Build one animation and write its code: whether to animate, which tool and properties, curve and duration, how it interrupts and exits. Use when asked to animate something, add motion or build a transition. Common component with a ready CSS recipe: transitions-dev. Rules only: emil-animations. Several elements: choreograph. Existing motion: review-animations, improve-animations.",
+    "animation-performance": "Fix an animation that drops frames: composite-only properties, main-thread work, CSS vs JS, will-change and GPU layers. Use when one animation is janky, choppy or stutters. A whole UI that is slow (long lists, loading, layout shift): emil-performance.",
+    "animation-vocabulary": "Name a motion effect from a vague description (\"the bouncy thing when a popover opens\" -> pop in), to prompt a person or an AI with the right term. Names only. Visual terms: emil-design-vocabulary; behavior terms: emil-engineering-vocabulary.",
+    "choreograph": "Coordinate several elements that animate together: what moves, in what order, how much they overlap, what stays still. Use for staggered lists, hero entrances, view swaps, multi-step flows, morphs, \"one after another\". One element: animate. Timing as a readable script or tuned live: interface-craft.",
+    "emil-animations": "Rules for motion in product UI: whether to animate at all, easing, duration, springs, enter and exit, hover and press feedback, reduced motion. Use to decide or check what a motion should be (modal, popover, drawer, toast, tooltip, button). Writing it: animate. Frame drops: animation-performance. Input delays and thresholds: emil-interaction-details.",
+    "find-animation-opportunities": "Find places in a codebase or UI that should animate but don't, and reject those that shouldn't; proposes exact values, writes no code. Use for \"what could be animated here?\" or \"make this feel more alive\". Fixing existing motion: improve-animations or review-animations.",
+    "gestures": "Build drag, swipe, fling and sheet interactions that follow the finger 1:1 and stay interruptible: drawers, bottom sheets, swipe-to-dismiss, drag-to-reorder, pull-to-refresh, hold-to-confirm, snap points, Vaul. Delays, thresholds and timers of other inputs (tooltips, menus, sliders): emil-interaction-details.",
+    "improve-animations": "Audit all motion code in a codebase and write a prioritized plan of fixes for other agents to carry out; read-only on source. Use for \"improve the animations\", \"audit the motion\" or a roadmap of animation fixes. One diff: review-animations. Too much motion: remove-animations.",
+    "interface-craft": "Josh Puckett's Interface Craft. Storyboard: rewrite a multi-stage animation as a readable timed script (named TIMING constants, stages). DialKit: add live sliders, spring and easing editors and a scrubbable timeline to tune values while the app runs. Design Critique: critique a screenshot or page. Which easing or duration: emil-animations.",
+    "remove-animations": "Remove motion an interface doesn't need (keyboard actions, high-frequency surfaces, decoration) and clean up after it; only subtracts. Use when an app has too much animation, feels over-animated or slow because of motion. Adding motion: find-animation-opportunities. Fixing motion that stays: improve-animations.",
+    "transitions-dev": "Ready CSS for 38 common UI transitions (dropdown, modal, panel, toast, tooltip, tabs, accordion, toggle, checkbox, number and text swaps, skeleton, shimmer, AI thinking and streaming states) with shared motion tokens. Use when a standard component needs a transition and a recipe fits; copy it, then check it against emil-animations, whose rules win. Custom or new motion: animate."
+  },
+  "summaries": {
+    "animate": "Build one animation, from decision to code",
+    "animation-performance": "Fix an animation that drops frames",
+    "animation-vocabulary": "The exact name for a motion effect",
+    "choreograph": "Several elements moving together: order and overlap",
+    "emil-animations": "Rules for motion: whether, easing, duration, springs",
+    "find-animation-opportunities": "Find where motion should be added (proposals only)",
+    "gestures": "Drag, swipe and sheets that follow the finger",
+    "improve-animations": "Audit all motion and plan fixes (read-only)",
+    "interface-craft": "Storyboard timing as code, DialKit live tuning, design critique",
+    "remove-animations": "Remove motion that adds nothing",
+    "review-animations": "Strict review of motion code",
+    "transitions-dev": "Copy-ready CSS for 38 common component transitions"
+  }
+}

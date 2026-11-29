@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7). The upstream description (about 700 characters) is shortened for Claude's description budget (fact C9). Illo still triggers only by name, as upstream intends: each image uses Codex or Grok quota, or OpenRouter money, and sends the idea or article text to an image model. Apply with `tbx adapt graphics`.",
+  "parts": [
+    {
+      "source": "illo",
+      "path": "skills/illo",
+      "to": "skills/illo",
+      "revision": "75c352ef6612544323e36a985ed0547f3f5bb129",
+      "input": "git:4be51a41cc3781c2c4204b72b8aef4c29dbc1dec",
+      "output": "t1:6328bdada84e00d9c48e4f9dcaeb32101387baf1f23cc16a531d54823ceaceff",
+      "importedAt": "2026-11-25"
+    }
+  ],
+  "descriptions": {
+    "illo": "Editorial illustrations where a recurring mascot performs the idea: one scene, a hand-drawn explainer diagram (stages, fan-out, timeline, loop), a 2-4 panel mini-comic, or a transparent mascot cutout, in 17 print styles; custom mascots; \"surprise me\". Use only when the user says \"illo\"; never for generic draw or image requests. Renders through the user's Codex or Grok CLI, or OpenRouter."
+  },
+  "summaries": {
+    "illo": "Mascot illustrations and explainer diagrams for articles (say \"illo\")"
+  }
+}

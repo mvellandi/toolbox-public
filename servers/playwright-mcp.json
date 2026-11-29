@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/server.schema.json",
+  "name": "playwright-mcp",
+  "description": "Playwright: browser automation through accessibility snapshots; Chromium, Firefox and WebKit.",
+  "server": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "@playwright/mcp@0.0.86"]
+  }
+}

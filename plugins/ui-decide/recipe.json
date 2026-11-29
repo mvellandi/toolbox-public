@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7). `names`: free Emil skills that the aiforui set replaced. Descriptions are shortened because Claude Code shows skill descriptions only within a shared budget (fact C9); each says the skill's job first and which neighbor to use otherwise. Apply with `tbx adapt ui-decide`. `summaries`: one-line summaries for `tbx skills` and .agents/toolbox.md.",
+  "parts": [
+    {
+      "source": "aiforui",
+      "path": "skills/emil-prototype",
+      "to": "skills/emil-prototype",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:71ac3ddd5e9306374036d6d1d3b7591961d71e59",
+      "output": "t1:fe2e136f31706cbc19a691454163a477351d374834903c56e92a026297d7b590",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-design-vocabulary",
+      "to": "skills/emil-design-vocabulary",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:04abe492711bb3e37b85931715e34d88929e7ef3",
+      "output": "t1:d63dcad616d101d854e6909f995ed2349f1d7d9f668023b22c886f4c947ae239",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-engineering-vocabulary",
+      "to": "skills/emil-engineering-vocabulary",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:fedc5326c6f7dcc052f80aeea10113b1601168f3",
+      "output": "t1:e5e642666751df5c4b6243e22ff4bd717961f186cad48039f7e4dc5ce674eeec",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-ask-emil",
+      "to": "skills/emil-ask-emil",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:64cbd2b7c2ad8a974902f228910e88bbd85ed18c",
+      "output": "t1:f4404cc6d7a85b74c775c2526887d06ba2f3603edd9c42d297a4a7a3430cb62d",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/pick-ui-library",
+      "to": "skills/pick-ui-library",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:0fec768a94dee684dcbd0b8da8a438ca214443d0",
+      "output": "t1:13ec7be1ce8b9f8a26e65e646d4f49b14a13f6aa398b9431d7d48dc595e26f66",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-product-thinking",
+      "to": "skills/emil-product-thinking",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:c7ae21752f2b4198114f6d6dfbfceaab1430c2be",
+      "output": "t1:3309c389a194eed043030ad3b04c6f5540cfc7e835ca287530450da5f769f6b1",
+      "importedAt": "2026-11-25"
+    }
+  ],
+  "names": {
+    "prototype": "emil-prototype",
+    "emil-design-eng": "emil-ui-review"
+  },
+  "descriptions": {
+    "emil-prototype": "Explore a UI direction with several genuinely different versions behind a live picker, with uncertain numbers on controls, then record what was picked. Use when someone wants options, variations or directions and the decision isn't made yet. Tuning one finished animation live: interface-craft (DialKit).",
+    "emil-design-vocabulary": "Name a visual design or UI concept precisely from a loose description (the space between two letters -> kerning) and settle near-synonyms (badge vs tag, tooltip vs popover). Names only. Motion terms: animation-vocabulary; behavior terms: emil-engineering-vocabulary.",
+    "emil-engineering-vocabulary": "Name a frontend engineering behavior from a vague description (\"the search waits until I stop typing\" -> debounce; \"the UI updates before the server confirms\" -> optimistic update). Names only. Visual terms: emil-design-vocabulary; motion terms: animation-vocabulary."
+  },
+  "summaries": {
+    "emil-ask-emil": "Which skill fits this problem, and in what order",
+    "emil-design-vocabulary": "The exact name for a visual or UI concept",
+    "emil-engineering-vocabulary": "The exact name for a frontend behavior or pattern",
+    "emil-product-thinking": "Is this product idea worth building? An interview",
+    "emil-prototype": "Several UI directions side by side behind a live picker",
+    "pick-ui-library": "Which library to use for a frontend task"
+  }
+}

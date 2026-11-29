@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7): descriptions shortened for Claude Code's description budget (fact C9). Apply with `tbx adapt launch`. `summaries`: one-line summaries for `tbx skills` and .agents/toolbox.md.",
+  "parts": [
+    {
+      "source": "aiforui",
+      "path": "skills/emil-package-my-work",
+      "to": "skills/emil-package-my-work",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:1f809705627bed3de845460bd92dbf97ffde42a7",
+      "output": "t1:90cb6f182de642d5f92b26cbf3ea5873c8f37fcd8a7d45cb63c76b600eee2e07",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "interface-craft",
+      "path": "skills/link-previews",
+      "to": "skills/link-previews",
+      "revision": "fa352676cdc1329b753f97d20ecc11d8a61f00b3",
+      "input": "git:7b76b15416ed2ad4f4f74c222996c3d6938383e3",
+      "output": "t1:0b1ff6b47d0f149a2d9651f5c61ec78e59ed37c929d1dc4eb8253d98fd4c3775",
+      "importedAt": "2026-11-25"
+    }
+  ],
+  "descriptions": {
+    "emil-package-my-work": "Make short, high-resolution videos of UI and motion work for X, newsletters and launch posts: explainers rendered frame by frame from HTML, hover reels and click-throughs of live components, recording pages, a touch cursor on phone recordings. Uses Chrome, playwright-core and ffmpeg.",
+    "link-previews": "Give every public page of a site its own Open Graph / Twitter share image in the site's look: drafts per page, a dev-only tool to adjust them, static PNGs, og:image and twitter:card metadata. Use for share images, social previews and link unfurls. React, Next.js, Vue, Svelte, Astro, Remix or plain HTML."
+  },
+  "summaries": {
+    "emil-package-my-work": "Videos of UI and motion work for launch posts",
+    "link-previews": "Share images (Open Graph) for every page"
+  }
+}

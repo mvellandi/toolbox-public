@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/server.schema.json",
+  "name": "shadcn-mcp",
+  "description": "shadcn/ui: browse and search component registries and get the add command. For shadcn/ui projects only.",
+  "server": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "shadcn@4.23.0", "mcp"]
+  }
+}

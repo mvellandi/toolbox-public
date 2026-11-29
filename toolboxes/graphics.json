@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/toolbox.schema.json",
+  "name": "graphics",
+  "description": "Graphic design for content: illustrations, explainer diagrams and mascots (Illo).",
+  "plugins": [
+    "graphics"
+  ]
+}

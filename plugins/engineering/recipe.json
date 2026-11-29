@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7). Upstream descriptions are kept (short enough, no overlap in the store). Matt Pocock's `tdd` is imported as `test-first` (rule 6: generic name). `test-first` still mentions Matt Pocock's `code-review` skill, which is not imported (the harness's own review command does that job). Policy: Matt Pocock's tracker flow (`to-spec`, `to-tickets`, `wayfinder`, `implement`, `triage`, `setup-matt-pocock-skills`) stays out while planning uses the owner's private planning plugin. Apply with `tbx adapt engineering`.",
+  "parts": [
+    {
+      "source": "mattpocock-skills",
+      "path": "skills/productivity/grilling",
+      "to": "skills/grilling",
+      "revision": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "input": "git:f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
+      "output": "t1:a7a5bb449a9398ffc554e0531b38af1900a9ada04e73385206751c67afa5c2dd",
+      "importedAt": "2026-11-26"
+    },
+    {
+      "source": "mattpocock-skills",
+      "path": "skills/engineering/domain-modeling",
+      "to": "skills/domain-modeling",
+      "revision": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "input": "git:db8ef024fb9a7b2022d57289359ae96cff0d8483",
+      "output": "t1:1a4c7a536739de013902dbce174db88bc9fd9b0bf58b25f9db09b5b699b499b3",
+      "importedAt": "2026-11-26"
+    },
+    {
+      "source": "mattpocock-skills",
+      "path": "skills/engineering/codebase-design",
+      "to": "skills/codebase-design",
+      "revision": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "input": "git:4cbe1c131e1ea54109cb1e4e5f3c505810db6606",
+      "output": "t1:08639722548d4141b41ef9a5699ca90f3c04f65cbb337a91f600391c61bf77ab",
+      "importedAt": "2026-11-26"
+    },
+    {
+      "source": "mattpocock-skills",
+      "path": "skills/engineering/diagnosing-bugs",
+      "to": "skills/diagnosing-bugs",
+      "revision": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "input": "git:5fdd6cc53385395441910b026c72d71768e993d4",
+      "output": "t1:f384669861c83a68a80c667aa92cc67c5a0a95e97cc5934661b9e1a3d3033819",
+      "importedAt": "2026-11-26"
+    },
+    {
+      "source": "mattpocock-skills",
+      "path": "skills/engineering/tdd",
+      "to": "skills/test-first",
+      "revision": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "input": "git:667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "output": "t1:d51580f640c3a9ef4549887a66db7da2f092411392920708dd5b02bb32cffb36",
+      "importedAt": "2026-11-26"
+    }
+  ],
+  "summaries": {
+    "grilling": "Interview in rounds, a recommended answer per question, until the plan is settled",
+    "domain-modeling": "Sharpen domain terms; keep GLOSSARY.md and ADRs current while designing",
+    "codebase-design": "Vocabulary and principles for deep modules, interfaces and seams",
+    "test-first": "Red-green loop at agreed seams, one vertical slice at a time",
+    "diagnosing-bugs": "Hard bugs: build a red-capable loop first, then ranked hypotheses and a regression test"
+  }
+}

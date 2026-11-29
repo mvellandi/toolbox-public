@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "motion",
+  "version": "0.1.9",
+  "description": "Animation and motion: rules, build, sequence, gestures, live tuning, review."
+}

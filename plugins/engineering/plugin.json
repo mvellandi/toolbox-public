@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "engineering",
+  "version": "0.1.1",
+  "description": "Engineering practice: design interviews, domain glossary and ADRs, module design, test-first development, bug diagnosis."
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7). `names`: free Emil skills that the aiforui set replaced. Descriptions are shortened because Claude Code shows skill descriptions only within a shared budget (fact C9); each says the skill's job first and which neighbor to use otherwise. Apply with `tbx adapt ui-foundation`. `summaries`: one-line summaries for `tbx skills` and .agents/toolbox.md.",
+  "parts": [
+    {
+      "source": "aiforui",
+      "path": "skills/emil-typography",
+      "to": "skills/emil-typography",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:e75a61766d22cd0619918a894dd1b2e5eec987fb",
+      "output": "t1:dc658f9b0c3036c20a086feeb617dc052619473e4e16229293ee41b3202c8f0a",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-color",
+      "to": "skills/emil-color",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:e66553fc2a8a1a5deaf73269bb18f24bd3d78137",
+      "output": "t1:35fd447dd3c4b0b3cf49d121ef7d8709eafc3447a32f3aa8e7c4f3922cc2adbc",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-surfaces",
+      "to": "skills/emil-surfaces",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:dbb72af222c8f3011b4c9f50ac4e8c2ad74e35d4",
+      "output": "t1:b35c9a261165eb4f14edd87ca034f85d60d8a67c5d93fcf68f148e0bac0e40bc",
+      "importedAt": "2026-11-25"
+    },
+    {
+      "source": "emil-kowalski-skills",
+      "path": "skills/apple-design",
+      "to": "skills/apple-design",
+      "revision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "input": "git:9bfcd2e17dbac4b390ab231bbf9bd3f3734b21ff",
+      "output": "t1:7a3d612ff02315105b9a40ccebe0c3124f86ba0ad418b8f9dadd59216c62447a",
+      "importedAt": "2026-11-25"
+    }
+  ],
+  "names": {
+    "prototype": "emil-prototype",
+    "emil-design-eng": "emil-ui-review"
+  },
+  "descriptions": {
+    "emil-typography": "Text on the web: font files and formats, variable axes and OpenType features, type scales, leading and tracking, line length, wrapping and truncation, links and underlines, selection, WCAG floors, Tailwind mapping. Use when choosing or pairing fonts, building a type scale or fixing text that sets badly.",
+    "emil-color": "Color in CSS through OKLCH: convert hex/rgb/hsl, build tonal scales and palettes, derive dark mode, fix text contrast (APCA, WCAG), stay inside sRGB or P3, define Tailwind v4 theme tokens. Use whenever a color value is picked, converted or audited. Shadows, borders, gradients: emil-surfaces.",
+    "emil-surfaces": "Shadows, borders, gradients, elevation and dark-mode surfaces: borders vs shadows, nested radii, hairlines, eased gradients and fades. Use when styling cards, buttons, containers, modals, dropdowns or images. Color values and contrast: emil-color.",
+    "apple-design": "Apple's interface and motion principles translated for the web: fluid, physical, interruptible motion, materials and depth, typography, feedback, spatial consistency, restraint. Use when the goal is an Apple-like feel or when reviewing against those foundations."
+  },
+  "summaries": {
+    "apple-design": "Apple's interface and motion principles for the web",
+    "emil-color": "Colors, palettes, dark mode and contrast in OKLCH",
+    "emil-surfaces": "Shadows, borders, gradients, depth and elevation",
+    "emil-typography": "Fonts, type scales, spacing, wrapping and truncation"
+  }
+}

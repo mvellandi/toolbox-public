@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/toolbox.schema.json",
+  "name": "ui-polish",
+  "description": "Improving an existing interface: refine and review, clean up after the agent, and motion.",
+  "plugins": [
+    "ui-refine",
+    "ui-cleanup",
+    "motion"
+  ]
+}

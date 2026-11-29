@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "graphics",
+  "version": "0.1.2",
+  "description": "Graphic design for content: illustrations, explainer diagrams and mascots for articles, posts and docs (not interface design)."
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/toolbox.schema.json",
+  "name": "writing",
+  "description": "Writing: prose without AI tells (neutral or with a voice), documentation structure, plain explanations. Combine with other toolboxes: tbx use <toolbox> writing.",
+  "plugins": [
+    "writing"
+  ]
+}

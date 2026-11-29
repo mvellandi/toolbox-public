@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ui-cleanup",
+  "version": "0.1.1",
+  "description": "Cleaning up after the agent: the signs of AI-generated UI."
+}

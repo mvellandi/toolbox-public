@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ui-decide",
+  "version": "0.1.2",
+  "description": "Before you build: options, vocabulary, library choice, product questions."
+}

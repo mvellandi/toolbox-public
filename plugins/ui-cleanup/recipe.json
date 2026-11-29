@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7). `names`: free Emil skills that the aiforui set replaced. Descriptions are shortened because Claude Code shows skill descriptions only within a shared budget (fact C9); each says the skill's job first and which neighbor to use otherwise. Apply with `tbx adapt ui-cleanup`. `summaries`: one-line summaries for `tbx skills` and .agents/toolbox.md.",
+  "parts": [
+    {
+      "source": "aiforui",
+      "path": "skills/emil-unslop-design",
+      "to": "skills/emil-unslop-design",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:e943cf3e519c3955ab95d3eb549ba99028427834",
+      "output": "t1:617032dec8ba831cd96e22bde050255d3a7f6c4551f48a571d218f58a3cdca17",
+      "importedAt": "2026-11-25"
+    }
+  ],
+  "names": {
+    "prototype": "emil-prototype",
+    "emil-design-eng": "emil-ui-review"
+  },
+  "descriptions": {
+    "emil-unslop-design": "Strip the visual tells of AI-generated UI (indigo gradients, glassmorphism, emoji feature grids, centered-hero sameness) and put a point of view back in. Use when a screen looks generic or vibe-coded, or after generating a landing page, dashboard or app screen."
+  },
+  "summaries": {
+    "emil-unslop-design": "Remove the signs of AI-generated UI"
+  }
+}

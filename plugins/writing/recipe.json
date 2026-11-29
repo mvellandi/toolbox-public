@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/recipe.schema.json",
+  "about": "Collection-side adjustments (docs/sources.md rule 7). ce-noslop and emil-unslop-writing share most rules; their descriptions split the work by register (neutral text vs. public pieces with a voice) and name each other. Every's ce-promote and ce-explain and pstack's unslop are not imported, so references to them are removed or pointed to ce-noslop. Apply with `tbx adapt writing`.",
+  "parts": [
+    {
+      "source": "compound-engineering",
+      "path": "skills/ce-noslop",
+      "to": "skills/ce-noslop",
+      "revision": "fcb5e3adc1890db34f482f73e2449f3c57a2f423",
+      "input": "git:310c3968c12d3f40cd38863e2cf7bebb6c1e38c6",
+      "output": "t1:979ac5e67e76e87aa9259fa86d408f4b391c30c6c0bd7b12f03d7c1fa0eed672",
+      "importedAt": "2026-11-26"
+    },
+    {
+      "source": "compound-engineering",
+      "path": "skills/wtf",
+      "to": "skills/wtf",
+      "revision": "fcb5e3adc1890db34f482f73e2449f3c57a2f423",
+      "input": "git:8c7c597bc3afc9ece5496b581e76e6a00cafde9d",
+      "output": "t1:0879e6c09e53c556560f1f659d86bc1c8f45af12680f7e904b11f9f5c302df33",
+      "importedAt": "2026-11-26"
+    },
+    {
+      "source": "pstack",
+      "path": "pstack/skills/technical-writing",
+      "to": "skills/technical-writing",
+      "revision": "b7b93c36be9bcc36a74db438e0fd385d660bc559",
+      "input": "git:545f2339fc1812c1b8343dec8937054a0dc29155",
+      "output": "t1:2e236b6056dc69c52b55d9ee488e45a529745a3ad59d2bb69deff112cf096576",
+      "importedAt": "2026-11-26"
+    },
+    {
+      "source": "aiforui",
+      "path": "skills/emil-unslop-writing",
+      "to": "skills/emil-unslop-writing",
+      "revision": "1ebf1df7c6a5eafed956f7fe02acfa705866bcb1",
+      "input": "git:1f5a3f3af7aaa7fe77ac9bb2c76a9aca350e396c",
+      "output": "t1:722649996dbc087057c4ea0062ab32ab21b771156dd6362208354db2a406b0b3",
+      "importedAt": "2026-11-26"
+    }
+  ],
+  "names": {
+    "unslop": "ce-noslop"
+  },
+  "descriptions": {
+    "ce-noslop": "Rewrite, check, or draft prose so it carries no AI writing tells, reads plainly on the first read, and keeps every source fact: docs, READMEs, commit and PR text, replies to the user, and the user's own writing (keeps their voice, minimal edits). Use when asked to make writing plainer or free of AI tells, or to check it for them. Public pieces that should sound like a person (blog or launch posts, newsletters, essays, marketing copy): emil-unslop-writing.",
+    "emil-unslop-writing": "Strip AI tells from a public piece, then give it a human voice (a reaction, first person, varied rhythm, specifics): blog and launch posts, newsletters, essays, marketing copy. Use when such a piece is written or reviewed, or when the user says it sounds like AI. Docs, READMEs, commits, replies, and the user's own text kept in their voice: ce-noslop.",
+    "wtf": "Explain the last message, or a supplied file, link, or passage, in plain language a person follows on the first read. Use when the user invokes wtf because they did not follow something. Use ce-noslop to rewrite prose."
+  },
+  "summaries": {
+    "ce-noslop": "Plain prose without AI tells: write, edit or check docs, replies and your own text",
+    "emil-unslop-writing": "Public pieces without AI tells and with a human voice (posts, newsletters)",
+    "technical-writing": "Doc type first, then sentence rules (Diátaxis, Google style, STE)",
+    "wtf": "Explains the last message, a file or a link in plain words"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/toolbox.schema.json",
+  "name": "engineering",
+  "description": "Engineering practice: design interviews, domain glossary and ADRs, module design, test-first, bug diagnosis. Combine with other toolboxes: tbx use <toolbox> engineering.",
+  "plugins": [
+    "engineering"
+  ]
+}

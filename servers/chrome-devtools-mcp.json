@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/server.schema.json",
+  "name": "chrome-devtools-mcp",
+  "description": "Chrome DevTools: drive Chrome, screenshots, performance traces, console, network, DOM and CSS.",
+  "server": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "chrome-devtools-mcp@1.13.0", "--no-usage-statistics", "--no-performance-crux"]
+  }
+}
