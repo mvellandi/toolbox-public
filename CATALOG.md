@@ -6,7 +6,15 @@ Reviewed third-party sources: what each one offers, at the commit it was reviewe
 
 Practice skills for designing, testing and debugging code. So far all from collections. Process skills that run a whole plan (Every's loop, Matt Pocock's tracker flow, pstack's mode) are compared with the owner's private planning plugin under "Planning, specs and staged execution" in Overlaps.
 
-## Planning
+## UI design
+
+## Writing
+
+Prose for people: docs, READMEs, commit and PR text, posts, replies. All parts so far come from collections. Writing skill files for agents is not here: see the review group "Agent craft and launch" (aiforui `emil-writing-skills`, `emil-borrow-a-brain`; Matt Pocock `writing-for-agents`).
+
+## Graphic design
+
+Images made for content (articles, posts, docs, share cards): illustrations, explainer diagrams, mascots. Interface design is under UI design. Related entries elsewhere: Interface Craft `link-previews` (share images per page), the Figma MCP server's `generate_image` and `generate_vector_illustration` tools.
 
 ### Illo
 

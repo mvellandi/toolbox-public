@@ -2,6 +2,5 @@
   "$schema": "https://raw.githubusercontent.com/mvellandi/toolbox/main/schemas/collection.schema.json",
   "format": 1,
   "id": "c-8a5d676f15f5",
-  "name": "Toolboxes",
-  "exportedFrom": "c-620eff341962"
+  "name": "Toolboxes"
 }
