@@ -23,10 +23,10 @@ On a new machine: clone the collection, `tbx source token <id>` for each paid so
 | Toolboxes | `toolboxes/<name>.json` | Named lists of plugins. |
 | Project MCP servers | `servers/<id>.json` | MCP servers with `install: project`. `tbx mcp add <id>` installs one in a project. |
 | Vendor adapters | `adapters/<id>.json` (optional) | Overrides an adapter bundled with tbx, for the same id. |
-| Friction | `friction.jsonl` | Dated notes from use: a skill misfired, was not picked, or gave poor advice (`tbx report --skill`). |
-| User settings | `~/.config/toolbox/config.json` (per user, not in the collection) | `reviewer`: the model for `tbx upgrade --review` (`{model, thinking}` for Pi, or `{command}`); no default. `collection`: where this collection is, if not `~/toolbox-collection`. |
+| Friction | `~/.local/state/toolbox/friction.jsonl` (per user, not in the collection) | Dated notes from use: a skill misfired, was not picked, or gave poor advice (`tbx report --skill`). |
+| User settings | `~/.config/toolbox/config.json` (per user, not in the collection) | `reviewer`: the model for `tbx upgrade --review` (`{model, thinking}` for Pi, or `{command}`); no default. `collections`: the collections tbx reads together, in order (the first one wins on a name). |
 
-The user-level `toolbox` agent skill comes with tbx (`tbx agent-skill install`), not from the collection.
+The user-level agent skills `toolbox` (a project's state) and `toolbox-curate` (organizing collections) come with tbx (`tbx agent-skill install`), not from the collection. The conventions for curating this collection are in `AGENTS.md`.
 
 Rules:
 
@@ -37,7 +37,7 @@ Rules:
 5. An MCP server that affects the project as a whole (browser control, documentation lookup, design tools, component registries) has `install: project`. It is never bundled into a plugin. It is installed separately in each project that needs it, with `tbx mcp add <id>`, from `servers/<id>.json`. The catalog records it so that its review is not repeated.
 6. Skill names: keep the upstream name. Rename on import (`--as`) only when the name is generic (`prototype`, `teach`, `tdd`, `code-review`) or already used in the collection; prefer a prefix that says the domain (`ui-prototype`). References to the old name inside the plugin are updated with it.
 7. Upstream text: keep it unchanged, so that updates stay easy to compare. The only edits are the recipe's adjustments, re-applied on every build: renames (from each part's `to`), `names` (a skill name in backticks or bold replaced, for skills that were renamed or replaced) and `descriptions` (a frontmatter description replaced: shorter for Claude Code's description budget, and saying which neighboring skill to use otherwise). `summaries` are one-line summaries for `tbx skills` and `.agents/toolbox.md`. After editing these by hand, run `tbx adapt <plugin>`: it rebuilds the plugin and records its new outputs. `about` says what the adjustments do and states the plugin's curation policy in a few lines (for example, which neighbor wins where two sources differ, or which upstream flow stays out and why); `move` leaves it with its plugin. Harness-specific frontmatter stays: `disable-model-invocation: true` hides a skill from the agent in Claude Code and Kimi Code (the user starts it), and Codex ignores it. A change that the adjustments cannot express belongs upstream (or in the owner's skills repository).
-8. Access and publishing. Every source in `sources.json` has an `access`: `public` (anyone can fetch it), `premium` (paid: it needs a token) or `private` (personal: never published). The collection holds only recipes and reviews, never skill content: builds fetch it into each user's cache, and installed copies in projects are hidden from git like every generated file. Paid content never becomes public (user, 2026-11-26). The owner's complete collection is a private repository (`toolbox-private`). The public collection (`toolbox-public`) is generated from it with `tbx collection export --public`, which leaves out private sources and everything that `publish` in `toolbox-collection.json` does not name, and lists what to read before a push. Someone without a membership gets the public parts of a toolbox, and tbx tells them which premium parts were left out and where to get access. Tokens are in the system's credential store, never in a file.
+8. Access and publishing. Every source in `sources.json` has an `access`: `public` (anyone can fetch it), `premium` (paid: it needs a token) or `private` (personal: never published). The collection holds only recipes and reviews, never skill content: builds fetch it into each user's cache, and installed copies in projects are hidden from git like every generated file. Paid content never becomes public (user, 2026-11-26). The owner keeps two collections that tbx reads together: this public one (public and premium sources) and a private repository (`toolbox-private`) for personal ones. A source lives in one of them, never both. Someone without a membership gets the public parts of a toolbox, and tbx tells them which premium parts were left out and where to get access. Tokens are in the system's credential store, never in a file.
 
 ## Where state lives
 
@@ -54,7 +54,7 @@ Decided 2026-11-26 after an outside review (in the legacy store's history). The 
 | Plugin policy ("Emil's rules win", "the tracker flow stays out") | the recipe's `about` | Stored, a few lines |
 | Parts to look at later | `private/plan.md`, each with its trigger | Stored, deleted when done |
 | Comparisons (which skill is better for a job) | Nowhere as current state; the dated review note in `private/NOTES.md` | Made when a review needs them |
-| Observations from use | Catalog `trial`, `strengths`, `limitations` (dated); `friction.jsonl` | Stored, dated, never rewritten |
+| Observations from use | Catalog `trial`, `strengths`, `limitations` (dated); friction notes (per user) | Stored, dated, never rewritten |
 
 ## Catalog format
 
